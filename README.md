@@ -275,6 +275,7 @@ Check whether text reads as AI-generated — and, on the flip side, tools that r
 
 Find and fix crawlability, indexation, and on-page issues.
 
+- [Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer) - 🔓 🆓 MIT-licensed Claude Code plugin for checking crawlability, broken links, and structured data, and planning on-page SEO changes.
 - [Google Search Console](https://search.google.com/search-console/about) - 🆓 Essential: indexation, query performance, and issue reports straight from Google.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - 🆓 Bing's counterpart, with bonus keyword research and technical recommendations.
 - [Yandex Webmaster](https://webmaster.yandex.com/) - 🆓 Indexing status, crawl stats, and query analytics for Yandex Search.
