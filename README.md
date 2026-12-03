@@ -387,6 +387,7 @@ Rank in map packs and manage listings across locations.
 - [SOCi](https://www.meetsoci.com/) - 🏢 Localized marketing and listings for enterprise multi-location brands.
 - [Localo](https://localo.com/) - Google Business Profile optimization and local rank tracking.
 - [PlePer](https://pleper.com/) - Local SEO tools and Google Business Profile audit utilities.
+- [LocalRadar](https://trylocalradar.com/) - Google Maps grid rank checker with a free 5×5 preview, top-3 coverage and competitor comparison.
 
 ## E-commerce & Marketplace SEO
 
