@@ -465,6 +465,7 @@ Validate markup, links, robots, and sitemaps.
 - [Rich Results Test](https://search.google.com/test/rich-results) - 🆓 Checks whether a page is eligible for Google rich results.
 - [Schema Markup Validator](https://validator.schema.org/) - 🆓 Validates Schema.org structured data of any type.
 - [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) - 🆓 Generates JSON-LD structured data for common schema types.
+- [Digital Scholar Schema Markup Generator](https://digitalscholar.in/schema-generator-tools/) - 🆓 Form-based JSON-LD generators for articles, events, FAQs, products, and local businesses.
 - [robots.txt Report (Search Console)](https://support.google.com/webmasters/answer/6062598) - 🆓 Inspect and debug how Google reads your robots.txt.
 - [XML Sitemap Validator](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - 🆓 Validates XML sitemaps for structural errors.
 - [Broken Link Checker](https://www.brokenlinkcheck.com/) - 🆓 Scans a site and reports dead internal and external links.
