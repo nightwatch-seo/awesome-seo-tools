@@ -358,6 +358,7 @@ Measure load performance and the metrics Google actually ranks on.
 Translate, localize, and get hreflang right for global audiences.
 
 - [Polylang](https://polylang.pro/) - 🆓 Popular free multilingual plugin for WordPress.
+- [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) - 🆓 🔓 Compare multilingual HTML exports against a baseline to flag broken hreflang return links and changed canonical URLs.
 - [hreflang Tags Generator](https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/) - 🆓 Aleyda Solís's free hreflang markup generator.
 - [Merkle Hreflang Tool](https://technicalseo.com/tools/hreflang/) - 🆓 Generate and validate hreflang annotations.
 - [Weglot Hreflang Checker](https://www.weglot.com/tools/hreflang-checker) - 🆓 Check hreflang implementation on any page.
