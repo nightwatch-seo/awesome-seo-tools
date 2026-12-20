@@ -361,6 +361,7 @@ Translate, localize, and get hreflang right for global audiences.
 - [hreflang Tags Generator](https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/) - 🆓 Aleyda Solís's free hreflang markup generator.
 - [Merkle Hreflang Tool](https://technicalseo.com/tools/hreflang/) - 🆓 Generate and validate hreflang annotations.
 - [Weglot Hreflang Checker](https://www.weglot.com/tools/hreflang-checker) - 🆓 Check hreflang implementation on any page.
+- [Phrasewing Hreflang Generator](https://localesync.wenked.org/hreflang-generator) - 🆓 Free hreflang tag and x-default markup generator for multilingual Framer sites.
 - [Weglot](https://www.weglot.com/) - Website translation that auto-adds hreflang and translated URLs.
 - [WPML](https://wpml.org/) - The established multilingual plugin for WordPress.
 - [ConveyThis](https://www.conveythis.com/) - Website translation with SEO-friendly multilingual output.
