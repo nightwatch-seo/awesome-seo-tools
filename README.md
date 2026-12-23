@@ -300,13 +300,13 @@ Purpose-built crawlers for large-scale audits, plus server-log analysis.
 - [LibreCrawl](https://librecrawl.com/) - 🔓 🆓 Open-source crawler with unlimited URLs and Playwright JS rendering.
 - [SEOnaut](https://seonaut.org) - 🔓 🆓 Open-source technical SEO auditing tool.
 - [Python SEO Analyzer](https://github.com/sethblack/python-seo-analyzer) - 🔓 🆓 Crawls a site, counts content, and flags technical issues from the CLI.
-- [Black SEO Analyzer](https://github.com/sethblack/black-seo-analyzer) - 🔓 🆓 CLI SEO analysis tuned for visibility in both search and AI answers.
 - [IncRev JavaScript Crawler](https://github.com/VesterlundCoder/SEO-JavaScript-Crawler-IncRev) - 🔓 🆓 Crawler that renders JavaScript for React, Vue, and Angular sites.
 - [Greenflare](https://greenflare.io/) - 🔓 🆓 Open-source, lightweight SEO crawler for Linux, Windows, and Mac.
 - [Xenu's Link Sleuth](https://home.snafu.de/tilman/xenulink.html) - 🆓 Classic free broken-link and site crawler for Windows.
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - The industry-standard desktop crawler (free up to 500 URLs).
 - [Screaming Frog Log File Analyser](https://www.screamingfrog.co.uk/log-file-analyser/) - Parse server logs to see exactly how bots crawl your site.
 - [Sitebulb](https://sitebulb.com/) - Audit crawler with prioritized hints and unusually clear visualizations.
+- [Black SEO Analyzer](https://www.blackseoanalyzer.com/) - Local desktop, CLI and MCP crawler for technical SEO audits with a one-time license.
 - [Lumar](https://www.lumar.io/) - 🏢 Enterprise cloud crawler (formerly DeepCrawl) for large, complex sites.
 - [Oncrawl](https://www.oncrawl.com/) - 🏢 Technical SEO crawler and log analyzer with data-science reporting.
 - [JetOctopus](https://jetoctopus.com/) - 🏢 Fast enterprise crawler with integrated log analysis.
