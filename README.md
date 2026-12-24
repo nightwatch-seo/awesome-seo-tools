@@ -254,6 +254,7 @@ Track and improve how your brand shows up in ChatGPT, Perplexity, Gemini, and Go
 - [Evertune](https://www.evertune.ai/) - Brand analytics for how models represent you across prompts.
 - [Trakkr](https://trakkr.ai/) - AI-visibility monitoring and reporting.
 - [Waikay](https://waikay.io/) - "What AI Knows About You" — brand and entity analysis in LLMs.
+- [Am I the Answer](https://amitheanswer.com) - AI visibility audit for local businesses: asks customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude, shows who gets recommended, and lists fixes.
 
 ## AI Content Detection & Humanizers
 
