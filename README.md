@@ -284,6 +284,7 @@ Find and fix crawlability, indexation, and on-page issues.
 - [BROWSEO](https://www.browseo.net) - 🆓 X-ray view of your page as a search engine sees it, stripped of styling.
 - [SSR Checker](https://www.crawlably.com/ssr-checker/) - 🆓 Compares server-rendered vs. client-rendered output for any URL.
 - [TechnicalSEO.com Tools](https://technicalseo.com/tools/) - 🆓 Free suite: robots, hreflang, schema, redirects, and more.
+- [Free Sitemap Checker](https://sitemap.stunlist.com/?ref=nightwatch-awesome) - 🆓 Finds a site's XML sitemap and checks sitemap URLs for 404 errors, redirects, noindex tags, robots.txt blocks and canonicals pointing elsewhere.
 - [SEO Review Tools](https://www.seoreviewtools.com/) - 🆓 Large free toolbox for audits, keywords, and links.
 - [URL Inspection (Search Console)](https://support.google.com/webmasters/answer/9012289) - 🆓 See how Google crawls, renders, and indexes a specific URL.
 - [Screpy](https://screpy.com/) - AI-assisted monitoring dashboard for SEO, speed, and uptime.
